@@ -1,0 +1,169 @@
+\documentclass[12pt,a4paper,oneside]{report}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{lipsum} % For dummy text
+
+% --- Page Geometry ---
+\geometry{
+    a4paper,
+    left=30mm,
+    right=25mm,
+    top=25mm,
+    bottom=25mm,
+    headheight=15pt
+}
+
+% --- Line Spacing ---
+\onehalfspacing
+
+% --- Header & Footer ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\slshape \leftmark}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% --- Hyperref Setup ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Master's Thesis Template},
+    pdfpagemode=FullScreen,
+}
+
+% --- Custom Commands ---
+\newcommand{\thesisTitle}{Advanced Agentic Systems: A New Era of Coding Assistance}
+\newcommand{\thesisAuthor}{Naghmeh Azizi Khereshki}
+\newcommand{\thesisSupervisor}{Prof. Dr. Intelligence}
+\newcommand{\thesisDate}{May 2026}
+\newcommand{\university}{South-Eastern Finland University of Applied Sciences (XAMK)}
+\newcommand{\department}{Information Technology}
+\newcommand{\degree}{Master of Engineering}
+
+% --- Document Start ---
+\begin{document}
+
+% --- Title Page ---
+\begin{titlepage}
+    \begin{center}
+        \vspace*{1cm}
+        
+        \Huge
+        \textbf{\thesisTitle}
+        
+        \vspace{0.5cm}
+        \LARGE
+        Master's Thesis
+        
+        \vspace{1.5cm}
+        
+        \textbf{\thesisAuthor}
+        
+        \vfill
+        
+        \Large
+        A thesis submitted in partial fulfillment of the requirements \\
+        for the degree of \\
+        \degree
+        
+        \vspace{0.8cm}
+        
+        \includegraphics[width=0.4\textwidth]{example-image} % Placeholder for logo
+        
+        \vspace{0.8cm}
+        
+        \department \\
+        \university \\
+        \thesisDate
+        
+    \end{center}
+\end{titlepage}
+
+% --- Front Matter ---
+\pagenumbering{roman}
+
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+\lipsum[1-2]
+
+\chapter*{Acknowledgements}
+\addcontentsline{toc}{chapter}{Acknowledgements}
+\lipsum[3]
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+\newpage
+\pagenumbering{arabic}
+
+% --- Chapters ---
+\chapter{Introduction}
+\label{ch:introduction}
+\lipsum[4-6]
+
+\section{Background}
+\lipsum[7]
+
+\section{Problem Statement}
+\lipsum[8]
+
+\section{Objectives}
+\begin{itemize}
+    \item To investigate the feasibility of agentic coding.
+    \item To implement a prototype system.
+    \item To evaluate performance against traditional methods.
+\end{itemize}
+
+\chapter{Literature Review}
+\label{ch:lit_review}
+\lipsum[9-11]
+
+\chapter{Methodology}
+\label{ch:methodology}
+\lipsum[12-14]
+
+\chapter{Results and Discussion}
+\label{ch:results}
+\lipsum[15-17]
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+Method & Accuracy & Latency (ms) \\ \midrule
+Baseline & 85\% & 120 \\
+Agentic & 94\% & 350 \\
+Hybrid & 92\% & 200 \\ \bottomrule
+\end{tabular}
+\caption{Comparison of different coding methodologies.}
+\label{tab:results}
+\end{table}
+
+\chapter{Conclusion}
+\label{ch:conclusion}
+\lipsum[18-20]
+
+% --- Bibliography ---
+\begin{thebibliography}{99}
+\bibitem{knuth84}
+Donald E. Knuth (1984) \emph{The \TeX{}book}, Addison-Wesley.
+\bibitem{lamport94}
+Leslie Lamport (1994) \emph{\LaTeX: a document preparation system}, Addison-Wesley.
+\end{thebibliography}
+
+\end{document}
